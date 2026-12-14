@@ -1,0 +1,17 @@
+Package: fiberxos-xfce-settings
+Version: 1.1.0
+Architecture: all
+Maintainer: Carlos Barboza <cbarbozac@crossover.co.cr>
+Depends: xfce4-settings, xfce4-panel, xfce4-taskmanager, xfce4-session, xfce4-terminal, python3, locales, sudo
+Recommends: hardinfo, xfce4-power-manager, pavucontrol, network-manager-gnome, xfce4-notifyd
+Filename: pool/main/fiberxos-xfce-settings_1.1.0_all.deb
+Size: 3808
+MD5sum: fb307ff5871588492baf10a9ac3a011e
+SHA1: 1a57006bc4bb9b9fef594ed9c5bf42a3347ace0c
+SHA256: 76f0ea4960c0c3d59211ceef235921f01fe88306abdf079e6f30e4a18587f3a3
+Section: xfce
+Priority: optional
+Description: Integracion de Configuracion y Sistema para FiberXOS con Xfce
+ Muestra los controles de escritorio y herramientas del sistema.
+ Usa applications-merged y conserva los menus personalizados.
+

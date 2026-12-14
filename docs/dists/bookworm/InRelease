@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: FiberXOS
+Label: FiberXOS
+Suite: bookworm
+Codename: bookworm
+Architectures: amd64
+Components: main
+Date: Mon, 14 Dec 2026 18:43:36 +0000
+SHA256:
+ ce3a07944f00d080b08d8b5d0d8d9c7c82e2bbc1f9a15fffa9b791c777b675fa 789 main/binary-amd64/Packages
+ 83cac0aaf3aad1417d579d65472271a1920eb32e54135d8e70429b1b77541920 523 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEOSU2vZgDkH6Qx9kjTahSQBx5FncFAmsgONgACgkQTahSQBx5
+FnfSzQwAp2VGMVkrUZjfzjV7AQdJHxh6qjMttx5PjWAeYyE+HBjeJpNLFVKf/sHu
+dlz4Bx/TTkdjTf5uJB2G1ba7I4eDV+z3piNtyLAI0CFbQRfMY+gU6sgRFVpgwtdv
+mthg3P6zMSVQFZ2jPDwPn/UHHqd2F4iLqOtAQzWI4e8CB1WON1uN6MFKlCyDWwGm
+pUEMTwyOxmsSjMzbxeodx2CenL17QKpfXfmYV8UOBabe7fgsJt+vzLpOSdUBcvxA
+nwhMN6SKynnYwIwWJ2j8cXRGiwcD2XAHPl5eaoNkGE4JEYy6gHKp8olIzHk6J9eL
+Q/twWb1ep+Dc+Ux0ONZGQPYlH1WXnTo+OXhh2jR0amMCsfp6jJwuLgHi0du4Jrdu
+26/mEvn3veRPR4Uve9wGXmEX9g08pggHXDcUJXSzg0t7iJxKeoWkgq1LKbSrb0Wc
+BjvFuZ/ZskkvSB1knR2L5mF5TiPPl16filDOn+DA9rVYwvMWOVxBV2pq2r+octNs
+y+UnXqpR
+=FiNf
+-----END PGP SIGNATURE-----

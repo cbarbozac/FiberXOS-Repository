@@ -1,0 +1,6 @@
+Types: deb
+URIs: https://cbarbozac.github.io/FiberXOS-Repository/
+Suites: bookworm
+Components: main
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/fiberxos.gpg

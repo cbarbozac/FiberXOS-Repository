@@ -1,0 +1,10 @@
+Origin: FiberXOS
+Label: FiberXOS
+Suite: bookworm
+Codename: bookworm
+Architectures: amd64
+Components: main
+Date: Mon, 14 Dec 2026 18:43:36 +0000
+SHA256:
+ ce3a07944f00d080b08d8b5d0d8d9c7c82e2bbc1f9a15fffa9b791c777b675fa 789 main/binary-amd64/Packages
+ 83cac0aaf3aad1417d579d65472271a1920eb32e54135d8e70429b1b77541920 523 main/binary-amd64/Packages.gz
