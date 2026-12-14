@@ -1,3 +1,35 @@
+Package: fiberxos-cloud-menu
+Version: 1.0.0
+Architecture: all
+Maintainer: Carlos Barboza <cbarbozac@crossover.co.cr>
+Depends: python3, xdg-utils, libnotify-bin
+Filename: pool/main/fiberxos-cloud-menu_1.0.0_all.deb
+Size: 4084
+MD5sum: 07ec34f3f16af2d5fec4a323c6039bb3
+SHA1: 2eef948958f5bb163b972544310b4de29a469643
+SHA256: 4c37898c5ebf27a63b6cb37075f922e66cacafd214fffe261ffaed8451043d93
+Section: xfce
+Priority: optional
+Description: Menú FiberXOS Cloud para XFCE
+ Aplica el catálogo incluido al iniciar sesión en perfiles compatibles.
+ Para revertir antes de desinstalar, ejecutar fiberxos-cloud-menu restaurar.
+
+Package: fiberxos-repository
+Version: 1.0.0
+Architecture: all
+Maintainer: Carlos Barboza <cbarbozac@crossover.co.cr>
+Depends: apt (>= 2.4), ca-certificates
+Filename: pool/main/fiberxos-repository_1.0.0_all.deb
+Size: 2040
+MD5sum: d30ecc2b9c77da7a35e39956f8f66a08
+SHA1: 596451f8160264317369f931271b84de464e2dc3
+SHA256: 888db2e1c7d4e4c0970f2292d5240c3056f9e4d9dcb29d52c3b105019c9883a6
+Section: admin
+Priority: optional
+Homepage: https://github.com/cbarbozac/FiberXOS-Repository
+Description: Repositorio oficial de FiberXOS para Debian 12 amd64
+ Configura APT para Bookworm con una clave publica limitada a FiberXOS.
+
 Package: fiberxos-xfce-settings
 Version: 1.1.0
 Architecture: all
