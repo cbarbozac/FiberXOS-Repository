@@ -4,7 +4,7 @@ Suite: bookworm
 Codename: bookworm
 Architectures: amd64
 Components: main
-Date: Mon, 14 Dec 2026 19:32:20 +0000
+Date: Tue, 15 Dec 2026 01:03:08 +0000
 SHA256:
- 6a151b2343a43d68130ea7742a37c7fb800fb96185a333c23bbd149f72a69cbd 2018 main/binary-amd64/Packages
- 557ac686f3b4258faf6488f6011176b254c349127960b6f807b230fc52668b17 1035 main/binary-amd64/Packages.gz
+ 80f6ed3e17bee820ff5891decd5b1ca5f1bf89dd543fdfdb8928f1b0e8e52492 2633 main/binary-amd64/Packages
+ afbfbf1be2ba58aca21ff73cf0a12617daa8c419b8cf67d365f0f23a9a7566bc 1145 main/binary-amd64/Packages.gz

@@ -14,6 +14,22 @@ Description: Menú FiberXOS Cloud para XFCE
  Aplica el catálogo incluido al iniciar sesión en perfiles compatibles.
  Para revertir antes de desinstalar, ejecutar fiberxos-cloud-menu restaurar.
 
+Package: fiberxos-cloud-menu
+Version: 1.0.1
+Architecture: all
+Maintainer: Carlos Barboza <cbarbozac@crossover.co.cr>
+Depends: python3, xdg-utils, libnotify-bin
+Filename: pool/main/fiberxos-cloud-menu_1.0.1_all.deb
+Size: 4376
+MD5sum: 69c67e36c7eaa0d60301d367db9f994a
+SHA1: 95057fcbaa9d755af58b638c63c6aabd008e0a61
+SHA256: 0578db5b04d7104aceea7f6565dbd4231d04fab6c7a39b56664147179facc1b0
+Section: xfce
+Priority: optional
+Description: Menú FiberXOS Cloud para XFCE
+ Aplica el catálogo incluido al iniciar sesión en perfiles compatibles.
+ Para revertir antes de desinstalar, ejecutar fiberxos-cloud-menu restaurar.
+
 Package: fiberxos-repository
 Version: 1.0.0
 Architecture: all
